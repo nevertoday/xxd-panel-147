@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 147｜Bento Food Packaging: 'bento-fies' a photo by mapping every key element, whether people, buildings, plants, sky, water or objects, onto real food such as rice, vegetables, egg, fruit, nori, cheese, sauce, jelly, roe and herbs, packed into one clear convenience-store deli box, bento tray or divided container and shot as realistic top-down packaged-food photography with fresh textures, moisture and natural light, in bright food colours derived from the photo, with a restrained Japanese konbini-style product label (name, short line, price, weight, barcode or dates) in any language. Photographic, not an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-147 or asks to turn a photo into a bento, food packaging, konbini deli box or food-substitution product shot.",
-  "short_description": "便当食材包装志：把照片里的一切换成食材，装进透明便利店熟食盒，拍成俯视商品照",
+  "short_description": "海苔米饭画·食材材质置换·便利店便当：把照片里的一切换成食材，装进透明便利店熟食盒，拍成俯视商品照",
   "zh-CN": {
-    "name": "便当食材包装志",
+    "name": "海苔米饭画·食材材质置换·便利店便当",
+    "old_name": "便当食材包装志",
+    "open": "你在便利店冷柜里见过这种便当吗？拿海苔做衣裳，把米饭铺成海，还贴着条码，看着就像能直接拿去结账。",
+    "points": [
+      {
+        "title": "顺着蛋丝滑到标签",
+        "text": "海边落日那张，海平线上贴着一枚圆蛋片，底下一列黄蛋丝铺在蓝白米粒上，当水面的反光。你的眼睛先落在圆蛋片上，顺着蛋丝往下滑，刚好停在白标签旁。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "影子居然是肉末铺的",
+        "text": "玩手影的女孩那张，墙上那团影子换成了深褐色的肉末。海苔勾边的小手只有一点点大，肉末影子却铺得大出一圈，这一大一小挨在黄炒蛋上，看着真像右边有盏灯打过来。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "写提示词分三步就行：先把原图按色块换成海苔、米饭和炒蛋，再装进透明分格便当盒里，俯拍出食材的颗粒。最后贴上带克重和条码的白标签，画面就成了货架上的商品。",
+    "trick_prompt": "将画面按色彩换成米饭、海苔、炒蛋与蔬果，装进透明分格便当盒；俯拍食材颗粒与盒盖反光，贴便利店品名、克重和条码标签。",
+    "when": "色块清楚、颜色亮堂的照片：海边日落、草地人像，或者简洁的插画。",
     "tagline": "把照片里的一切换成食材，装进一个透明便利店熟食盒，拍成俯视商品照。",
     "look": "这一款不是插画，而是逼真的俯拍食品摄影。照片里的人物、建筑、植物、天空、水面或器物，被换成米饭、蔬菜、鸡蛋、水果、海苔、奶酪、酱汁、果冻、鱼籽、香草等食材，按原画面的结构摆进一个透明熟食盒、便当托盘或分格容器里：第一眼认出原画面，第二眼才发现全是吃的。能看到透明盒的材质、食材的颗粒、切面和湿润感，光线自然新鲜。颜色从照片转成食材本身的颜色，明亮诱人。盒上贴一张克制的日系便利店标签，可以有品名、短句、价格、重量、条码或保质信息，四周留有余白。",
     "traits": [
