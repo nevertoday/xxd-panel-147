@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 147｜Bento Food Packaging
+# XXD Panel 147｜Nori Rice Art · Food as Material · Convenience-Store Bento
 
 **Swaps everything in your photo for food, packs it into a clear convenience-store deli box and shoots it from above.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever spotted a bento like this in a convenience-store fridge? Nori forms the clothing, rice becomes the sea, and a barcode makes the whole thing look ready to scan at the till.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Follow the egg ribbons"><br><strong>Follow the egg ribbons</strong><br>In the seaside sunset image, a round slice of egg sits on the horizon. Below it, a line of yellow egg ribbons lies across the blue and white rice like reflections on the water. Your eye lands on the egg first, then follows the ribbons down to the white label.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The shadow is minced meat"><br><strong>The shadow is minced meat</strong><br>In the image of someone making a shadow puppet, the shadow on the wall has become dark brown minced meat. The little hand, outlined in nori, is tiny beside the much larger meat shadow. Set against the yellow scrambled egg, the size difference makes it look as if a lamp is shining from the right.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Build the prompt in three steps: map the original image's colour blocks to nori, rice and scrambled egg; place them in a clear, divided bento box and shoot from above to show the ingredients' texture. Finish with a white label bearing the weight in grams and a barcode. That makes the image read like a product on a shop shelf.
+
+Copy this line:
+
+> Map the image's colour blocks to rice, nori, scrambled egg and vegetables, then arrange them in a clear, divided bento box. Shoot from above to show the texture of the rice grains and reflections on the lid. Add a label with a convenience-store product name, weight in grams and barcode.
+
+**When to use it:** Try it with photos that have clear colour blocks and bright colours: a seaside sunset, a portrait in a grassy setting, or a simple illustration.
+
+**Formerly:** Bento Food Packaging<br>**Keywords:** Bento-fication · Food substitution by meaning · One clear deli box · Top-down food photography · Fresh ingredient colours · Restrained product label
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 147 prompt.
 
-- **What it looks like:** This is realistic top-down food photography, not an illustration. People, buildings, plants, sky, water or objects in the photo are replaced by food such as rice, vegetables, egg, fruit, nori, cheese, sauce, jelly, roe and herbs, arranged after the original's structure inside one clear deli box, bento tray or divided container: at first glance you recognise the photo, at second glance it is all food. You can see the clear plastic, grains, cut surfaces and moisture under fresh natural light. The photo's colours become the natural colours of the food, bright and appetising. A restrained Japanese konbini-style label sits on the box, with a product name, short line, price, weight, barcode or best-before date, and there is breathing room around it.
-- **Keywords:** Bento-fication · Food substitution by meaning · One clear deli box · Top-down food photography · Fresh ingredient colours · Restrained product label
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

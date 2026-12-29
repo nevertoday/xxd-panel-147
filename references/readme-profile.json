@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 147｜Bento Food Packaging: 'bento-fies' a photo by mapping every key element, whether people, buildings, plants, sky, water or objects, onto real food such as rice, vegetables, egg, fruit, nori, cheese, sauce, jelly, roe and herbs, packed into one clear convenience-store deli box, bento tray or divided container and shot as realistic top-down packaged-food photography with fresh textures, moisture and natural light, in bright food colours derived from the photo, with a restrained Japanese konbini-style product label (name, short line, price, weight, barcode or dates) in any language. Photographic, not an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-147 or asks to turn a photo into a bento, food packaging, konbini deli box or food-substitution product shot.",
+  "skill_description": "XXD Panel 147｜Nori Rice Art · Food as Material · Convenience-Store Bento: 'bento-fies' a photo by mapping every key element, whether people, buildings, plants, sky, water or objects, onto real food such as rice, vegetables, egg, fruit, nori, cheese, sauce, jelly, roe and herbs, packed into one clear convenience-store deli box, bento tray or divided container and shot as realistic top-down packaged-food photography with fresh textures, moisture and natural light, in bright food colours derived from the photo, with a restrained Japanese konbini-style product label (name, short line, price, weight, barcode or dates) in any language. Photographic, not an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-147 or asks to turn a photo into a bento, food packaging, konbini deli box or food-substitution product shot. Formerly Bento Food Packaging.",
   "short_description": "海苔米饭画·食材材质置换·便利店便当：把照片里的一切换成食材，装进透明便利店熟食盒，拍成俯视商品照",
   "zh-CN": {
     "name": "海苔米饭画·食材材质置换·便利店便当",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Bento Food Packaging",
+    "name": "Nori Rice Art · Food as Material · Convenience-Store Bento",
+    "old_name": "Bento Food Packaging",
+    "open": "Ever spotted a bento like this in a convenience-store fridge? Nori forms the clothing, rice becomes the sea, and a barcode makes the whole thing look ready to scan at the till.",
+    "points": [
+      {
+        "title": "Follow the egg ribbons",
+        "text": "In the seaside sunset image, a round slice of egg sits on the horizon. Below it, a line of yellow egg ribbons lies across the blue and white rice like reflections on the water. Your eye lands on the egg first, then follows the ribbons down to the white label.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "The shadow is minced meat",
+        "text": "In the image of someone making a shadow puppet, the shadow on the wall has become dark brown minced meat. The little hand, outlined in nori, is tiny beside the much larger meat shadow. Set against the yellow scrambled egg, the size difference makes it look as if a lamp is shining from the right.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Build the prompt in three steps: map the original image's colour blocks to nori, rice and scrambled egg; place them in a clear, divided bento box and shoot from above to show the ingredients' texture. Finish with a white label bearing the weight in grams and a barcode. That makes the image read like a product on a shop shelf.",
+    "trick_prompt": "Map the image's colour blocks to rice, nori, scrambled egg and vegetables, then arrange them in a clear, divided bento box. Shoot from above to show the texture of the rice grains and reflections on the lid. Add a label with a convenience-store product name, weight in grams and barcode.",
+    "when": "Try it with photos that have clear colour blocks and bright colours: a seaside sunset, a portrait in a grassy setting, or a simple illustration.",
     "tagline": "Swaps everything in your photo for food, packs it into a clear convenience-store deli box and shoots it from above.",
     "look": "This is realistic top-down food photography, not an illustration. People, buildings, plants, sky, water or objects in the photo are replaced by food such as rice, vegetables, egg, fruit, nori, cheese, sauce, jelly, roe and herbs, arranged after the original's structure inside one clear deli box, bento tray or divided container: at first glance you recognise the photo, at second glance it is all food. You can see the clear plastic, grains, cut surfaces and moisture under fresh natural light. The photo's colours become the natural colours of the food, bright and appetising. A restrained Japanese konbini-style label sits on the box, with a product name, short line, price, weight, barcode or best-before date, and there is breathing room around it.",
     "traits": [
@@ -65,14 +82,31 @@
     ]
   },
   "ja": {
-    "name": "弁当食材パッケージ",
-    "tagline": "写真の中のすべてを食材に置き換え、透明なコンビニ惣菜パックに詰めて真上から撮った商品写真にします。",
+    "name": "海苔ご飯の絵・食材への置き換え・コンビニ弁当",
+    "old_name": "弁当食材パッケージ",
+    "open": "コンビニの冷蔵ケースで、こんなお弁当を見たことがありますか。海苔が服になり、ご飯が海になって、バーコードまで付いています。レジに持っていけそうですね。",
+    "points": [
+      {
+        "title": "錦糸卵をたどるとラベルへ",
+        "text": "海辺の夕日の画像では、水平線に丸い卵のスライスが1枚あります。その下には、青と白の米粒の上に黄色い錦糸卵が並び、水面の反射を表しています。目はまず丸い卵に止まり、錦糸卵をたどって、白いラベルのそばで止まります。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "影がひき肉になってる",
+        "text": "手で影絵を作る人の絵では、壁の影が濃い茶色のひき肉に置き換わっています。海苔で縁取った小さな手に対して、ひき肉の影はひと回り大きく広がっています。黄色い炒り卵の上で大小が並ぶので、右側から光が当たっているように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "コツは3段階です。まず、元画像の色のかたまりを、ご飯、海苔、炒り卵に置き換えます。次に、透明な仕切り付き弁当箱に収め、俯瞰で食材の粒を見せます。最後に、内容量とバーコードを記した白いラベルを貼れば、棚に並ぶ商品らしくなります。",
+    "trick_prompt": "元画像の色のかたまりを、ご飯、海苔、炒り卵、野菜や果物に置き換え、透明な仕切り付き弁当箱に収める。俯瞰で食材の粒とふたの反射を見せ、コンビニの品名、重量、バーコードを記したラベルを貼る。",
+    "when": "色の面がはっきりした明るい写真に。海辺の夕日や草地の人物写真、シンプルなイラストなど。",
+    "tagline": "写真の中のものをすべて食材に置き換え、透明なコンビニ弁当の容器に詰めて、真上から撮った商品写真にします。",
     "look": "これはイラストではなく、写実的な真上からの食品写真です。写真の人物、建物、植物、空、水面、器などを、ご飯、野菜、卵、果物、海苔、チーズ、ソース、ゼリー、魚卵、ハーブなどの食材に置き換え、元の画面の構造どおりに透明な惣菜パック、弁当トレー、仕切り付き容器に一つ詰めます。ひと目で元の写真だとわかり、二度見るとすべて食べ物だと気づく仕掛けです。透明パックの質感、食材の粒、切り口、みずみずしさが自然な光の中で見えます。写真の色は食材そのものの色になり、明るくおいしそうです。パックには控えめな日本のコンビニ風ラベルが貼られ、商品名、短い一言、価格、重さ、バーコード、消費期限などが入り、周りには余白があります。",
     "traits": [
-      "弁当化",
-      "意味で選ぶ食材の置き換え",
-      "透明な惣菜パック一つ",
-      "真上からの食品写真",
+      "お弁当仕立て",
+      "食材への置き換え",
+      "透明な弁当容器1つ",
+      "俯瞰の食品写真",
       "新鮮な食材の色",
       "控えめな商品ラベル"
     ],
@@ -88,15 +122,32 @@
     ]
   },
   "ko": {
-    "name": "도시락 식재료 패키징",
-    "tagline": "사진 속 모든 것을 식재료로 바꿔 투명한 편의점 반찬 용기에 담고 위에서 찍은 상품 사진으로 만듭니다.",
+    "name": "밥과 김으로 만든 그림 · 식재료 재질 치환 · 편의점 도시락",
+    "old_name": "도시락 식재료 패키징",
+    "open": "편의점 냉장 진열대에서 이런 도시락을 본 적 있나요? 김으로 옷을 만들고, 밥을 바다처럼 깔고, 바코드까지 붙였어요. 그대로 계산대로 가져가도 될 것 같아요.",
+    "points": [
+      {
+        "title": "달걀 지단을 따라 라벨까지",
+        "text": "바닷가 노을 그림에서는 수평선에 둥근 달걀 조각 하나가 놓여 있어요. 그 아래 파란색과 흰색 밥알 위로 노란 달걀 지단이 여러 줄로 놓여 있어 물빛 반사처럼 보여요. 눈이 먼저 둥근 달걀 조각에 닿고, 지단을 따라 내려가면 흰 라벨 옆에서 멈춰요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "그림자가 다진 고기라니",
+        "text": "손 그림자 놀이를 하는 사람 그림에서는 벽의 그림자 덩어리가 짙은 갈색 다진 고기로 바뀌었어요. 김으로 테두리를 낸 손은 아주 작고, 다진 고기 그림자는 그보다 한층 크게 펼쳐져 있어요. 노란 스크램블드에그 위에 크기가 다른 두 모양이 붙어 있어 오른쪽에 조명이 있는 것처럼 보여요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "프롬프트는 세 단계로 쓰면 돼요. 먼저 원본 이미지의 색 덩어리를 밥, 김, 달걀로 바꿔요. 다음엔 투명한 칸막이 도시락 용기에 담고, 위에서 찍어 식재료의 알갱이가 보이게 해요. 마지막으로 중량과 바코드가 있는 흰 라벨을 붙이면 진열대 상품처럼 보여요.",
+    "trick_prompt": "그림을 색에 맞춰 밥, 김, 달걀, 채소와 과일로 바꾸고 투명한 칸막이 도시락 용기에 담기; 위에서 내려다보며 식재료 알갱이와 뚜껑 반사를 담기; 편의점 상품명, 중량, 바코드 라벨 붙이기.",
+    "when": "색 덩어리가 분명하고 색이 환한 사진에 잘 맞아요. 바닷가 노을, 잔디밭 인물 사진, 간결한 그림에도 써 보세요.",
+    "tagline": "사진 속 모든 것을 식재료로 바꿔 투명한 편의점 도시락 용기에 담고, 위에서 내려다본 상품 사진으로 촬영해요.",
     "look": "이것은 일러스트가 아니라 사실적인 탑뷰 음식 사진입니다. 사진 속 사람, 건물, 식물, 하늘, 물, 그릇 등을 밥, 채소, 달걀, 과일, 김, 치즈, 소스, 젤리, 생선알, 허브 같은 식재료로 바꿔, 원래 화면의 구조대로 투명 반찬 용기, 도시락 트레이, 칸막이 용기 하나에 담습니다. 첫눈에는 원래 사진이 보이고, 다시 보면 전부 음식이라는 걸 알게 됩니다. 투명 용기의 재질, 식재료의 알갱이, 단면, 촉촉함이 자연스러운 신선한 빛 아래 보입니다. 사진의 색은 식재료 고유의 색으로 바뀌어 밝고 먹음직스럽습니다. 용기에는 절제된 일본 편의점풍 라벨이 붙어 상품명, 짧은 문구, 가격, 중량, 바코드, 유통기한 등이 들어가고 주변에는 여유 공간이 있습니다.",
     "traits": [
-      "도시락화",
-      "의미에 따른 식재료 치환",
-      "투명 반찬 용기 하나",
+      "도시락으로 재구성",
+      "식재료 의미 치환",
+      "투명한 도시락 용기 하나",
       "탑뷰 음식 사진",
-      "신선한 식재료 색",
+      "신선한 식재료 색감",
       "절제된 상품 라벨"
     ],
     "good": [
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "تغليف البنتو الغذائي",
-    "tagline": "يستبدل كل ما في صورتك بالطعام، ويعبّئه في علبة أطعمة جاهزة شفافة من متجر صغير، ويصوّره من الأعلى.",
+    "name": "رسم بالأرز والنوري · استبدال الخامات بالطعام · بينتو من المتجر",
+    "old_name": "تغليف البنتو الغذائي",
+    "open": "هل صادفت علبة طعام كهذه في ثلاجة متجر؟ يصير ورق النوري ثياباً، ويمتدّ الأرزّ كأنه بحر، وفوقه باركود؛ تبدو كأنها جاهزة للدفع عند الصندوق.",
+    "points": [
+      {
+        "title": "من خيوط البيض إلى الملصق",
+        "text": "في مشهد غروب البحر، تستقرّ دائرة من البيض عند خط الأفق. وتنساب خيوط البيض الصفراء فوق حبات الأرزّ الزرقاء والبيضاء كأنها انعكاس على الماء. تقع العين أولاً على دائرة البيض، ثم تتبع الخيوط إلى أسفل حتى تتوقف بجانب الملصق الأبيض.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "ظلّ مصنوع من لحم مفروم",
+        "text": "في مشهد الشخص الذي يصنع ظلالاً باليدين، تحوّل الظل على الجدار إلى لحم مفروم بني داكن. تبدو اليد الصغيرة المحددة بالنوري ضئيلة، بينما يمتد ظل اللحم حولها أكبر بكثير. تتجاور اليد والظل فوق البيض المخفوق الأصفر، فيخيّل إليك أن مصباحاً يضيء من جهة اليمين.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "اكتب الموجّه في ثلاث خطوات: استبدل أولاً كتل الألوان في الصورة الأصلية بالأرزّ والنوري والبيض المخفوق. ثم ضعها في علبة طعام شفافة ذات فواصل، وصوّرها من أعلى لتظهر حبيبات المكوّنات. أخيراً أضف ملصقاً أبيض عليه اسم المنتج والوزن والباركود، فتبدو الصورة كمنتج على رف متجر.",
+    "trick_prompt": "استبدل كتل الألوان في الصورة بالأرزّ والنوري والبيض المخفوق والخضروات، وضعها في علبة طعام شفافة ذات فواصل؛ صوّر حبيبات المكوّنات وانعكاس الضوء على الغطاء من أعلى، وأضف ملصقاً باسم المنتج والوزن بالجرام والباركود كما على عبوات المتاجر.",
+    "when": "لصور ألوانها زاهية وكتلها اللونية واضحة: غروب على الشاطئ، أو شخص في مرج، أو رسم بسيط.",
+    "tagline": "يحوّل كل ما في الصورة إلى مكوّنات طعام، ويضعها في علبة شفافة للأطعمة الجاهزة كما تُباع في المتاجر، ثم يصوّرها من الأعلى.",
     "look": "هذا تصوير طعام واقعي من الأعلى، لا رسم. يُستبدل الأشخاص والمباني والنباتات والسماء والماء والأشياء في الصورة بأطعمة كالأرز والخضار والبيض والفاكهة وأعشاب النوري البحرية والجبن والصلصة والهلام وبيض السمك والأعشاب العطرية، وتُرتَّب على بنية الصورة الأصلية داخل علبة أطعمة شفافة أو صينية بنتو أو وعاء مقسّم واحد: في النظرة الأولى تعرف الصورة، وفي الثانية تكتشف أن كل شيء طعام. يظهر البلاستيك الشفاف وحبيبات الطعام ومقاطعه ورطوبته تحت ضوء طبيعي منعش. تتحول ألوان الصورة إلى ألوان الطعام الطبيعية، زاهية وشهية. وعلى العلبة ملصق مقتضب بأسلوب المتاجر اليابانية الصغيرة، فيه اسم المنتج وعبارة قصيرة والسعر والوزن والرمز الشريطي أو تاريخ الصلاحية، مع مساحة تنفّس حولها.",
     "traits": [
-      "تحويل إلى بنتو",
-      "استبدال الطعام بحسب المعنى",
-      "علبة أطعمة شفافة واحدة",
-      "تصوير طعام من الأعلى",
-      "ألوان مكوّنات طازجة",
-      "ملصق منتج مقتضب"
+      "تحويل الصورة إلى وجبة بينتو",
+      "تحويل عناصر الصورة إلى مكوّنات طعام",
+      "علبة شفافة واحدة للأطعمة الجاهزة",
+      "تصوير الطعام من الأعلى",
+      "ألوان المكوّنات الطازجة",
+      "ملصق منتج بسيط"
     ],
     "good": [
       "مناظر بسيطة بمساحات لونية واضحة: غروب على البحر، تلال خضراء، سماء زرقاء وغيوم، حقول أرز",
